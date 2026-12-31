@@ -13,6 +13,7 @@ dependencies:
   ahmnouira_theme:
     path: ../
 
+  material_ui: ^1.14.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

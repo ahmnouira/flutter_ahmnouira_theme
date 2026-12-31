@@ -1,6 +1,6 @@
 name: ahmnouira_theme
 description: Reusable Flutter design tokens and light/dark Material themes.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/ahmnouira/flutter_ahmnouira_theme
 homepage: https://github.com/ahmnouira/flutter_ahmnouira_theme
 
@@ -11,6 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:

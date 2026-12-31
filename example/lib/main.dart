@@ -1,5 +1,5 @@
 import 'package:ahmnouira_theme/ahmnouira_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const ThemeExampleApp());
 
