@@ -1,3 +1,7 @@
+## 0.1.3
+
+- Add error, gray, yellow, and purple color tokens.
+
 ## 0.1.2
 
 - Complete package metadata with a concise description, Pub.dev homepage, issue tracker, and topics.

@@ -9,6 +9,11 @@ void main() {
       expect(AppColors.black, const Color(0xff111827));
       expect(AppColors.white, Colors.white);
       expect(AppColors.trans, Colors.transparent);
+      expect(AppColors.error, const Color(0xffFB344F));
+      expect(AppColors.gray5, const Color(0xffB5B5B5));
+      expect(AppColors.yellow, const Color(0xffFFC700));
+      expect(AppColors.yellow2, const Color(0xFffFE81A));
+      expect(AppColors.purple3, const Color(0xffF8B1FA));
     });
   });
 

@@ -7,6 +7,8 @@ class AppColors {
 
   static const Color trans = Colors.transparent;
 
+  static const Color error = Color(0xffFB344F);
+
   /// #111827
   static const Color black = Color(0xff111827);
 
@@ -21,6 +23,7 @@ class AppColors {
 
   static const Color blueShadow = Color(0xff375DFB);
   static const Color blueShadow2 = Color(0xff253EA7);
+  static const Color dialogCheck = Color(0xff144EE3);
 
   // grey
   static const Color grey = Color(0xffD7D7D7);
@@ -32,7 +35,14 @@ class AppColors {
   /// #ACB5BB
   static const Color gray4 = Color(0xffACB5BB);
 
-  static const Color dialogCheck = Color(0xff144EE3);
+  static const Color gray5 = Color(0xffB5B5B5);
+
+  // Yellow
+  static const Color yellow = Color(0xffFFC700);
+  static const Color yellow2 = Color(0xFffFE81A);
+
+  // Purple
+  static const Color purple3 = Color(0xffF8B1FA);
 
   /// #893E9C
   static const Color purple11 = Color(0xff893E9C);
