@@ -1,3 +1,7 @@
+## 0.1.2
+
+- Complete package metadata with a concise description, Pub.dev homepage, issue tracker, and topics.
+
 ## 0.1.1
 
 - Add the `material_ui` dependency required by the package and example imports.
