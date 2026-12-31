@@ -1,7 +1,7 @@
 {
   "version": "0.2",
   "language": "en,en-GB",
-  "words": ["ahmnouira", "Nouira", "pubspec"],
+  "words": ["ahmnouira", "Nouira", "pubspec", "xsss"],
   "ignorePaths": [
     "node_modules/**",
     "dist/**",

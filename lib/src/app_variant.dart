@@ -1,0 +1,1 @@
+enum AppVariant { primary, secondary }

@@ -1,40 +1,77 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+# ahmnouira_theme
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
-
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
-# ahmnouira_pub
-
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+A small collection of reusable colors, spacing values, shadows, screen metrics, and light/dark Material themes for Flutter apps.
 
 ## Features
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+- A consistent `AppColors` palette and `AppSizes` spacing scale.
+- Reusable `AppShadows` for cards and surfaces, plus an `AppGradients` preset.
+- `AppTheme.light()` and `AppTheme.dark()` Material theme factories.
+- `Screen` helpers for the current Flutter view's logical dimensions.
 
-## Getting started
+## Requirements
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+- Flutter 3.47 or newer
+- Dart 3.13.7 or newer
+
+## Installation
+
+Add the package to your app:
+
+```sh
+flutter pub add ahmnouira_theme
+```
 
 ## Usage
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
+Import the package and apply one of the provided themes:
 
 ```dart
-const like = 'sample';
+import 'package:flutter/material.dart';
+import 'package:ahmnouira_theme/ahmnouira_theme.dart';
+
+MaterialApp(
+  theme: AppTheme.light(),
+  darkTheme: AppTheme.dark(),
+  themeMode: ThemeMode.system,
+  home: Scaffold(
+    appBar: AppBar(title: const Text('Themed app')),
+    body: Padding(
+      padding: const EdgeInsets.all(AppSizes.md),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: AppColors.white,
+          boxShadow: [AppShadows.shadow4],
+        ),
+        child: const Padding(
+          padding: EdgeInsets.all(AppSizes.lg),
+          child: Text('Hello, ahmnouira_theme!'),
+        ),
+      ),
+    ),
+  ),
+)
 ```
 
-## Additional information
+A complete sample app is available in [`example/`](example/).
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+## API notes
+
+`Screen.width` and `Screen.height` return logical-pixel dimensions for Flutter's first view. For layout that must respond to the current widget's constraints or account for system insets, prefer `LayoutBuilder` and `MediaQuery` respectively.
+
+## Development
+
+Run the package checks from the package root:
+
+```sh
+flutter pub get
+flutter analyze
+flutter test
+flutter pub publish --dry-run
+```
+
+Please open an issue or pull request in the [GitHub repository](https://github.com/ahmnouira/flutter_ahmnouira_theme) for bugs and contributions.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).

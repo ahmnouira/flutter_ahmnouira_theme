@@ -1,12 +1,12 @@
-name: ahmnouira_pub
-description: "Flutter template for my packages"
-version: 0.0.1
-repository: https://github.com/ahmnouira/flutter_ahmnouira_pub
-homepage: https://github.com/ahmnouira/flutter_ahmnouira_pub
+name: ahmnouira_theme
+description: Reusable Flutter design tokens and light/dark Material themes.
+version: 0.1.0
+repository: https://github.com/ahmnouira/flutter_ahmnouira_theme
+homepage: https://github.com/ahmnouira/flutter_ahmnouira_theme
 
 environment:
   sdk: ^3.13.7
-  flutter: ">=1.17.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
